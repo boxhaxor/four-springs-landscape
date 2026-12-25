@@ -47,9 +47,9 @@ In **Settings > Pages**, set **Source** to **GitHub Actions**. Then open **Actio
 
 The form stays hidden until a key is added.
 
-### Connect the domain
+### Connect fourspringsct.com
 
-1. In **Settings > Pages > Custom domain**, enter the domain and save.
+1. In **Settings > Pages > Custom domain**, enter `fourspringsct.com` and save.
 2. At the company where the domain was bought, add the DNS records listed in [GitHub's guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
 3. When GitHub shows the DNS check has passed, turn on **Enforce HTTPS**. This can take up to a day.
 4. Run **Actions > Publish website** once more so page addresses use the new domain.
