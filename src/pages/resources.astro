@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import { resources } from '../content';
+---
+<Base title="Gardening resources">
+  <div class="wrap block page">
+    <h1>Gardening resources</h1>
+    <ul class="resources">
+      {resources.map((item) => (
+        <li>
+          <h2><a href={item.link}>{item.name}</a></h2>
+          <p>{item.about}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</Base>

@@ -1,0 +1,73 @@
+# Each block is one row in the gallery.
+#   photo:   file name of a picture in src/assets/photos
+#   caption: text shown under the picture
+#   alt:     short description for people who can't see the picture
+
+- title: Patio installation
+  photos:
+    - photo: patio-before.jpg
+      caption: Before
+      alt: White house with patchy snow and bare lawn at the front entrance
+    - photo: patio-after.jpg
+      caption: After
+      alt: The same entrance with a curved stone patio, green shrubs, and lawn
+
+- title: Bethany's house
+  photos:
+    - photo: front-bed-before.jpg
+      caption: Clean slate
+      alt: Brick house with plain lawn running up to the front wall
+    - photo: front-bed-after.jpg
+      caption: New front bed (Bethany's design)
+      alt: The same house with a new mulched bed, a young tree, and stones
+    - photo: front-bed-2020.jpg
+      caption: Bethany's garden in 2020
+      alt: The front bed in August 2020 with the tree and shrubs grown in
+
+- title: Screening the neighbor
+  photos:
+    - photo: screening-before.jpg
+      caption: Before
+      alt: Open lawn with a clear view of the blue house next door
+    - photo: screening-after.jpg
+      caption: After
+      alt: A long mulched bed of mixed shrubs and evergreens in front of the blue house
+
+- title: Beaver dam control
+  photos:
+    - photo: beaver-dam.jpg
+      caption: Impressive impoundment
+      alt: A person standing beside a long beaver dam holding back a woodland pond
+    - photo: dam-control.jpg
+      caption: We fixed flooding issues with the device we built and installed
+      alt: A long corrugated pipe and wire cage laid out on grass beside the water
+
+- title: Containers
+  photos:
+    - photo: winter-container-porch.jpg
+      caption: Flower arrangement
+      alt: Metal tub of evergreen boughs and red berries on a stone porch
+    - photo: gazebo-container.jpg
+      caption: Barbara's gazebo, with blue mist flower, vervain, and African daisy
+      alt: Terracotta pot of purple and pale yellow flowers beside a gazebo
+    - photo: winter-container-wall.jpg
+      caption: Flower arrangement
+      alt: Metal bucket of evergreens and berries on an old stone wall
+
+- title: In bloom
+  photos:
+    - photo: rudbeckia.jpg
+      caption: Rudbeckia 'Henry Iler'
+      alt: Yellow quilled rudbeckia flowers with dark centers
+    - photo: monarda.jpg
+      caption: Monarda didyma
+      alt: Bright red-pink bee balm flower
+    - photo: anemone.jpg
+      caption: Anemone
+      alt: Pale pink anemones with a bumblebee at one yellow center
+    - photo: cleome.jpg
+      caption: Cleome
+      alt: Pink cleome flower head against green lawn
+    - photo: dahlia.jpg
+      caption: Dahlia!
+      alt: Hand holding a yellow and pink dahlia in the sun

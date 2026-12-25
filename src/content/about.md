@@ -1,0 +1,7 @@
+Hello! I'm Jonathan, owner of Four Springs Landscape and Garden, LLC.
+
+Four Springs is owned and operated entirely within Connecticut and we work in Litchfield County. Emphasizing quality work done in consideration of the immediate and wider environment, Four Springs excels in balancing client objectives and design with site and budget requirements. From planting a few containers to a full landscape design and installation, the goal is to create a pleasant, functional garden space.
+
+I was fortunate to spend my formative years exploring the dappled shade of New England's fern and forb-filled fens and forests. Trained in technical theater with an MFA from the University of Connecticut, I learned how art and craft inform each other in design and production. The language of form, color, texture, scale and proportion translates with great facility to the human imprint on landscapes, with which I began working in earnest in 2010. In addition to being a 2013 UConn Master Gardener, I also hold Horticulture and Design Certificates from the highly respected Berkshire Botanical Garden educational program. I'm grateful for the opportunities, experiences, and relationships gained from work in several local nurseries and landscaping outfits before starting Four Springs in 2016.
+
+In my spare time, I am an avid volunteer, a good baker, and occasionally I work in my own yard. Thanks for your time and consideration, and we hope to be able to assist you!

@@ -1,0 +1,17 @@
+# Business details used across the whole site.
+name: Four Springs Landscape & Garden, LLC
+owner: Jonathan
+phone: 917.743.0905
+email: foursprings.landscape@gmail.com
+facebook: https://www.facebook.com/fourspringslandscape/
+
+# The big text at the top of the home page.
+headline: Pleasant, functional garden spaces in Litchfield County
+intro: From planting a few containers to a full landscape design and installation, Four Springs balances your goals with your site and your budget.
+
+# What Google shows under the site name in search results.
+description: Garden design, installation, and seasonal care in Litchfield County, Connecticut. A small company emphasizing safe, quality work.
+
+# Contact form key from https://web3forms.com (free). This key is safe to be public.
+# While it is empty, the form is hidden and visitors see the phone and email only.
+form_key: ""

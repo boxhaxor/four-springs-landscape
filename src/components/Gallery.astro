@@ -1,0 +1,49 @@
+---
+import { Image, getImage } from 'astro:assets';
+import { gallery, photo } from '../content';
+const groups = await Promise.all(gallery.map(async (group) => ({
+  ...group,
+  photos: await Promise.all(group.photos.map(async (item) => {
+    const src = photo(item.photo);
+    return { ...item, src, large: (await getImage({ src, width: Math.round(Math.min(src.width, 1800, (1800 * src.width) / src.height)), format: 'webp' })).src };
+  })),
+})));
+---
+{groups.map((group) => (
+  <section class="project">
+    <h3>{group.title}</h3>
+    <div class="photos" style={`--n:${Math.min(group.photos.length, 5)}`}>
+      {group.photos.map((item) => (
+        <figure>
+          <a href={item.large} data-zoom data-caption={`${group.title}: ${item.caption}`}>
+            <Image src={item.src} alt={item.alt} widths={[360, 640, 960]} sizes="(max-width: 700px) 92vw, 45vw" />
+          </a>
+          <figcaption>{item.caption}</figcaption>
+        </figure>
+      ))}
+    </div>
+  </section>
+))}
+<dialog id="viewer" aria-label="Photo viewer">
+  <form method="dialog"><button>Close</button></form>
+  <img alt="" />
+  <p></p>
+</dialog>
+<script>
+  // Without JavaScript the links simply open the larger photo.
+  const viewer = document.querySelector<HTMLDialogElement>('#viewer')!;
+  const image = viewer.querySelector('img')!;
+  const caption = viewer.querySelector('p')!;
+  document.querySelectorAll<HTMLAnchorElement>('[data-zoom]').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+      event.preventDefault();
+      image.src = link.href;
+      image.alt = link.querySelector('img')!.alt;
+      caption.textContent = link.dataset.caption!;
+      viewer.showModal();
+    });
+  });
+  viewer.addEventListener('click', (event) => { if (event.target === viewer) viewer.close(); });
+  viewer.addEventListener('close', () => image.removeAttribute('src'));
+</script>

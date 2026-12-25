@@ -1,0 +1,47 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Gallery from '../components/Gallery.astro';
+import Contact from '../components/Contact.astro';
+import { Content as About } from '../content/about.md';
+import { Content as ServicesIntro } from '../content/services-intro.md';
+import { settings, services, photo, path, telHref } from '../content';
+---
+<Base>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>{settings.headline}</h1>
+      <p>{settings.intro}</p>
+      <p class="actions">
+        <a class="button" href={path('#contact')}>Book a free consultation</a>
+        <a class="text-link" href={telHref}>Call {settings.phone}</a>
+      </p>
+    </div>
+    <Image class="hero-photo" src={photo('cleome.jpg')} alt="Pink cleome in bloom against a green lawn" widths={[640, 1000, 1600, 2000]} sizes="(max-width: 860px) 100vw, 55vw" loading="eager" fetchpriority="high" />
+  </section>
+
+  <section id="services" class="wrap split block">
+    <div class="prose">
+      <h2>Services</h2>
+      <ServicesIntro />
+    </div>
+    <ul class="services">{services.map((service) => <li>{service}</li>)}</ul>
+  </section>
+
+  <section id="gallery" class="tint">
+    <div class="wrap block">
+      <h2>Gallery</h2>
+      <Gallery />
+    </div>
+  </section>
+
+  <section id="about" class="wrap split block about">
+    <Image src={photo('jonathan.jpg')} alt={`${settings.owner} kneeling among snapdragons in a garden`} widths={[480, 800, 1200]} sizes="(max-width: 860px) 92vw, 42vw" />
+    <div class="prose">
+      <h2>About</h2>
+      <About />
+    </div>
+  </section>
+
+  <Contact />
+</Base>
