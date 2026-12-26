@@ -1,6 +1,6 @@
 # Links on the Resources page. Copy a block to add another.
 - name: Ecological Landscape Alliance
-  link: http://ecolandscaping.org
+  link: https://ecolandscaping.org/
   about: The Ecological Landscape Alliance has been a leader in promoting sustainable approaches to landscape design, construction, and management. ELA's commitment to innovative ideas and evidence-based practices has made the organization both a trusted resource and a vibrant community of landscape professionals and devoted gardeners.
 - name: Mad Gardeners, Inc.
   link: https://madgardeners.org/
@@ -9,32 +9,32 @@
   link: http://www.missouribotanicalgarden.org/plantfinder/plantfindersearch.aspx
   about: The Missouri Botanical Garden's mission is "To discover and share knowledge about plants and their environment in order to preserve and enrich life"
 - name: CIPWG - CT Invasive Plants
-  link: http://cipwg.uconn.edu/
+  link: https://cipwg.uconn.edu/
   about: Organized in 1997 as an ad-hoc group, the Connecticut Invasive Plant Working Group (CIPWG) meets 1 to 2 times per year to collaborate and share information about invasive plant issues affecting Connecticut and the region. The group includes federal, state, and town agency staff, researchers, nursery growers, educators, master gardeners, community members, and interested citizens.
 - name: Berkshire Botanical Garden
-  link: https://berkshirebotanical.org/
+  link: https://www.berkshirebotanical.org/
   about: The Garden's mission is to fulfill the community's need for information, education and inspiration concerning the art and science of gardening and the preservation of our local environment.
-- name: IPANE - Invasive Plant Atlas
-  link: https://www.eddmaps.org/ipane/
+- name: EDDMapS - Invasive Species Maps
+  link: https://www.eddmaps.org/
   about: EDDMapS is a web-based mapping system for documenting invasive species and pest distribution
 - name: UMass Landscape Message
-  link: https://ag.umass.edu/landscape/landscape-message
+  link: https://www.umass.edu/agriculture-food-environment/landscape/landscape-message
   about: The Landscape Message is an educational newsletter and update intended to inform and guide horticultural professionals in the management of our collective landscape.
 - name: Lady Bird Johnson Wildflower Center
-  link: http://www.wildflower.org/
+  link: https://www.wildflower.org/
   about: The University of Texas at Austin Lady Bird Johnson Wildflower Center uses native plants to restore and create sustainable, beautiful landscapes.
 - name: UConn Home & Garden
-  link: http://www.ladybug.uconn.edu/
+  link: https://homegarden.cahnr.uconn.edu/
   about: The UConn Home & Garden Education Center accepts requests for assistance or information on horticultural topics and garden and household pests from individuals throughout Connecticut as well as solicitations from out-of-state and, occasionally, international clients
 - name: UConn Ornamental Plant Database
-  link: http://hort.uconn.edu/
+  link: https://plantdatabase.uconn.edu/
   about: This site is dedicated to the ornamental attributes, appropriate use, and identification of woody landscape plants.
 - name: Connecticut Historic Gardens
-  link: http://www.cthistoricgardens.org/
+  link: https://cthistoricgardens.org/
   about: Connecticut's Historic Gardens (CHG) cultivates a passion for the diversity of historic gardens at distinctive historic homes in Connecticut.
 - name: American Chestnut Foundation
-  link: https://www.acf.org/
+  link: https://tacf.org/
   about: The return of the American chestnut to its former native range in the Appalachian hardwood forest ecosystem is a major restoration project that requires a multi-faceted effort involving members and volunteers, scientific research, sustained funding, and most importantly, a sense of the past and a hope for the future.
 - name: American Chestnut Cooperators' Foundation
-  link: http://www.accf-online.org/
+  link: https://accf-online.org/
   about: The American Chestnut Cooperators' Foundation is a nonprofit scientific and educational foundation dedicated to restoring the American Chestnut Tree to its former place in our Eastern hardwood forests.
