@@ -9,9 +9,10 @@ You can do all of this on github.com. Open a file, click the pencil, edit, then 
 
 | To change | Edit |
 | --- | --- |
-| Phone, email, headline, Facebook link | `src/content/settings.yaml` |
+| Phone, email, headline, credentials, Facebook link | `src/content/settings.yaml` |
 | List of services | `src/content/services.yaml` |
 | Text beside the services | `src/content/services-intro.md` |
+| Common questions | `src/content/questions.yaml` |
 | About text | `src/content/about.md` |
 | Gallery photos and captions | `src/content/gallery.yaml` |
 | Plant warranty | `src/content/warranty.md` |

@@ -6,11 +6,18 @@ email: foursprings.landscape@gmail.com
 facebook: https://www.facebook.com/fourspringslandscape/
 
 # The big text at the top of the home page.
-headline: Pleasant, functional garden spaces in Litchfield County
-intro: From planting a few containers to a full landscape design and installation, Four Springs balances your goals with your site and your budget.
+headline: Landscaping and garden design in Litchfield County, Connecticut
+intro: From planting a few containers to a full landscape design and installation, Four Springs creates pleasant, functional garden spaces that fit your site and your budget.
 
-# What Google shows under the site name in search results.
-description: Garden design, installation, and seasonal care in Litchfield County, Connecticut. A small company emphasizing safe, quality work.
+# Short facts shown under the buttons at the top of the home page.
+credentials:
+  - 2013 UConn Master Gardener
+  - Horticulture and Design Certificates, Berkshire Botanical Garden
+  - In business since 2016
+founded: "2016"
+
+# What Google may show under the home page in search results.
+description: Landscaping, garden design, planting, and seasonal cleanup in Litchfield County, Connecticut. Free on-site consultation. Call 917.743.0905.
 
 # Contact form key from https://web3forms.com (free). This key is safe to be public.
 # While it is empty, the form is hidden and visitors see the phone and email only.

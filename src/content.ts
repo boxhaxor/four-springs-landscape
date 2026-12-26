@@ -6,6 +6,7 @@ import type { ImageMetadata } from 'astro';
 import settingsText from './content/settings.yaml?raw';
 import servicesText from './content/services.yaml?raw';
 import galleryText from './content/gallery.yaml?raw';
+import questionsText from './content/questions.yaml?raw';
 import resourcesText from './content/resources.yaml?raw';
 
 function read<T extends z.ZodType>(file: string, text: string, schema: T): z.infer<T> {
@@ -21,9 +22,11 @@ const text = z.string().min(1);
 export const settings = read('settings.yaml', settingsText, z.object({
   name: text, owner: text, phone: text, email: text, facebook: text,
   headline: text, intro: text, description: text,
+  credentials: z.array(text), founded: text,
   form_key: z.string().nullish(),
 }));
 export const services = read('services.yaml', servicesText, z.array(text));
+export const questions = read('questions.yaml', questionsText, z.array(z.object({ question: text, answer: text })));
 export const resources = read('resources.yaml', resourcesText, z.array(z.object({ name: text, link: text, about: text })));
 
 const files = import.meta.glob<{ default: ImageMetadata }>('./assets/photos/*.{jpg,jpeg,png,webp,JPG,JPEG,PNG}', { eager: true });

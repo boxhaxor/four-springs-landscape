@@ -44,6 +44,12 @@ nav a:hover { color: var(--pink); text-decoration: underline; }
 .hero-text p { font-size: 1.2rem; max-width: 34rem; margin: 1.5rem 0 0; color: var(--muted); }
 .hero-photo { width: 100%; height: 100%; object-fit: cover; min-height: 0; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; }
+.credentials { list-style: none; margin: 2rem 0 0; padding: 1.1rem 0 0; border-top: 1px solid var(--line); display: grid; gap: .3rem; font-size: 1rem; font-weight: 500; }
+.questions { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem clamp(2rem, 6vw, 6rem); }
+.questions dl { margin: 0; }
+.questions dl > div { padding: 1.25rem 0; border-top: 1px solid var(--line); }
+.questions dt { font: 600 1.25rem/1.3 var(--display); }
+.questions dd { margin: .5rem 0 0; max-width: 65ch; }
 .text-link { font-size: 1rem; font-weight: 600; }
 
 .prose > * + * { margin-top: 1.1rem; }
@@ -98,7 +104,7 @@ dialog button { font: 600 1rem 'Figtree Variable', sans-serif; padding: .5rem 1r
   html { scroll-padding-top: 8.5rem; }
 }
 @media (max-width: 860px) {
-  .split, .hero { grid-template-columns: 1fr; }
+  .split, .hero, .questions { grid-template-columns: 1fr; }
   .hero { min-height: 0; }
   .hero-text { padding: 2.5rem 1.25rem; }
   .hero-photo { height: 60vw; }
